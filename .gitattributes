@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.ttf binary
+logo/source/logo.svg -text
+css/** -text
+fonts/OFL.txt -text

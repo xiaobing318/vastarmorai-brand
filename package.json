@@ -1,0 +1,35 @@
+{
+  "name": "@vastarmorai/vastarmorai-brand",
+  "version": "0.1.0",
+  "description": "Brand assets for Vastarmor AI",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiaobing318/vastarmorai-brand.git"
+  },
+  "files": [
+    "BRAND-USAGE.md",
+    "css/*.css",
+    "css/LICENSE",
+    "fonts/OFL.txt",
+    "fonts/variable/*.ttf",
+    "logo/source/logo.svg",
+    "logo/svg/**/*.svg"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    "./*": "./*"
+  },
+  "scripts": {
+    "generate": "node scripts/generate-icons.mjs",
+    "validate": "node scripts/validate-assets.mjs",
+    "test": "npm run validate && node --test scripts/package.test.mjs",
+    "prepack": "npm run validate"
+  },
+  "devDependencies": {
+    "@xmldom/xmldom": "0.9.12"
+  }
+}
